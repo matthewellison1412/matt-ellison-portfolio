@@ -1,3 +1,9 @@
 {
-  "sections": []
+  "sections": [
+    {
+      "show": true,
+      "heading": "Finance",
+      "body": "asdf"
+    }
+  ]
 }
